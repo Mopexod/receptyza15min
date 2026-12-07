@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Домашняя кухня — рецепты за 15 минут</title>
+  <meta name="description" content="Проверенные короткие рецепты на каждый день и праздничный стол с видео на YouTube." />
+  <link rel="alternate" type="application/rss+xml" title="Домашняя кухня — RSS" href="https://mopexod.github.io/receptyza15min/feed.xml" />
+  <style>
+    :root { --bg:#FAF8F4; --card:#FFFFFF; --border:#E8E2D8; --text:#1C1917; --muted:#57534E; --accent:#C84B31; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Manrope, "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    .wrap { max-width:1100px; margin:0 auto; padding:28px 18px 56px; }
+    header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding-bottom:22px; margin-bottom:28px; border-bottom:1px solid var(--border); }
+    h1 { font-size:28px; font-weight:800; letter-spacing:-0.02em; }
+    .sub { color:var(--muted); font-size:15px; margin-top:4px; }
+    .yt-btn { display:inline-block; background:var(--accent); color:#FFF; text-decoration:none; font-weight:700; font-size:14px; padding:11px 20px; border-radius:999px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; display:flex; flex-direction:column; transition:transform 0.15s; }
+    .card:hover { transform:translateY(-3px); }
+    .card img { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; }
+    .card-body { padding:14px 16px 18px; }
+    .badge { display:inline-block; font-size:12px; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:6px; }
+    .card-title { font-size:17px; font-weight:800; line-height:1.25; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    footer a { color:var(--accent); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Домашняя кухня: рецепты за 15 минут</h1>
+        <p class="sub">Короткие видеорецепты и идеи красивой подачи на каждый день и праздник</p>
+      </div>
+      <a class="yt-btn" href="https://www.youtube.com/@receptyza15min" target="_blank" rel="noopener">Наш YouTube-канал →</a>
+    </header>
+
+    <main class="grid">
+      
+      <a class="card" href="recipes/r13.html">
+        <img src="pins/pin_13.jpg" alt="Тарталетки с красной рыбой" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">10 мин</div>
+          <div class="card-title">Тарталетки с красной рыбой</div>
+        </div>
+      </a>
+      
+      <a class="card" href="recipes/r12.html">
+        <img src="pins/pin_12.jpg" alt="Прозрачный холодец из свинины и курицы" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">5 часов</div>
+          <div class="card-title">Прозрачный холодец из свинины и курицы</div>
+        </div>
+      </a>
+      
+      <a class="card" href="recipes/r11.html">
+        <img src="pins/pin_11.jpg" alt="Классическая сельдь под шубой" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">25 мин</div>
+          <div class="card-title">Классическая сельдь под шубой</div>
+        </div>
+      </a>
+      
+      <a class="card" href="recipes/r10.html">
+        <img src="pins/pin_10.jpg" alt="Классический салат Оливье" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">25 мин</div>
+          <div class="card-title">Классический салат Оливье</div>
+        </div>
+      </a>
+      
+      <a class="card" href="recipes/r8.html">
+        <img src="pins/pin_8.jpg" alt="Та самая подлива как в столовой" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">10 мин</div>
+          <div class="card-title">Та самая подлива как в столовой</div>
+        </div>
+      </a>
+      
+      <a class="card" href="recipes/r7.html">
+        <img src="pins/pin_7.jpg" alt="Тесто для пирожков за 15 минут" loading="lazy" />
+        <div class="card-body">
+          <div class="badge">15 мин</div>
+          <div class="card-title">Тесто для пирожков за 15 минут</div>
+        </div>
+      </a>
+      
+    </main>
+
+    <footer>
+      <span>© Домашняя кухня (@receptyza15min)</span>
+      <a href="feed.xml">RSS-лента для Pinterest</a>
+    </footer>
+  </div>
+</body>
+</html>
