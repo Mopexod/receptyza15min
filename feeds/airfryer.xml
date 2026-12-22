@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Домашняя Кухня за 15 минут — Рецепты в аэрогриле — готовим быстро и вкусно</title>
+    <link>https://mopexod.github.io/receptyza15min/</link>
+    <description>Короткие проверенные рецепты за 15 минут с видео на YouTube и идеями красивой подачи.</description>
+    <language>ru</language>
+    <atom:link href="https://mopexod.github.io/receptyza15min/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Лазанья в аэрогриле за 20 минут — простой рецепт</title>
+      <link>https://mopexod.github.io/receptyza15min/recipes/r96.html</link>
+      <guid isPermaLink="true">https://mopexod.github.io/receptyza15min/recipes/r96.html</guid>
+      <pubDate>Tue, 22 Dec 2026 06:33:31 +0000</pubDate>
+      <description>Быстрая и невероятно сочная домашняя лазанья в аэрогриле с аппетитной сырной корочкой. Простой рецепт на обед или ужин! #лазанья_в_аэрогриле #лазанья #рецепты_в_аэрогриле #быстрый_ужин #вкусный_ужин #простые_рецепты</description>
+      <enclosure url="https://mopexod.github.io/receptyza15min/pins/pin_96.jpg" length="233978" type="image/jpeg" />
+      <media:content url="https://mopexod.github.io/receptyza15min/pins/pin_96.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>
